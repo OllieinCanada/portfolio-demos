@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Cedar | Notebook counter</title>
+<style>body{font:18px system-ui;max-width:42rem;margin:3rem auto;padding:1rem;color:#293c34;background:#faf7f0}a{color:#214e43}nav,form{display:flex;gap:1em;flex-wrap:wrap;align-items:center}button,input,select{font:inherit;padding:.4em}output{display:block;white-space:pre-wrap;margin:1rem 0}[hidden]{display:none!important}</style>
+<main><h1>Notebook counter</h1><p>Independent synthetic merchant-support exercise. No Shopify connection or checkout.</p>
+<nav aria-label="Theme controls"><button id="preview">Preview theme</button><button id="published">Published theme</button><button id="enable">Enable published embed</button></nav>
+<p id="view">Published theme · embed disabled</p><a href="#notebook">Find the notebook</a><section id="notebook"><h2>Pocket notebook</h2>
+<form hidden><label>Inscription <select name="inscription"><option>North</option><option>South</option></select></label>
+<label>Quantity <input name="qty" type="number" min="1" max="9" value="1" required></label><button>Add notebook</button></form></section>
+<output aria-live="polite"></output><div id="remove"></div><p id="total">Total units: 0</p></main><script src="cart.js"></script></html>
